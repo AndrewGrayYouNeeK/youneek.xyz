@@ -51,7 +51,7 @@ export default function AirTrafficFrame({ title, description, path, children }) 
           <Link to="/air-traffic" className="font-heading text-sm font-bold tracking-[0.2em] text-primary">
             YNK
           </Link>
-          <nav className="flex flex-wrap items-center gap-x-4 gap-y-1" aria-label="YNK Air Traffic">
+          <nav className="flex flex-wrap items-center gap-x-4 gap-y-1" aria-label="YNK Air Traffic™">
             {NAV.map((item) => (
               <NavLink key={item.to} to={item.to} end={item.end} className={navClass}>
                 {item.label}

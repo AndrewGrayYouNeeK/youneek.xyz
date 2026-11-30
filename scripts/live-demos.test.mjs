@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { LIVE_DEMOS, REPOS } from '../src/data/repos.js';
-import { applyChallengePolicy, classifyResponse } from './verify-url.mjs';
+import { applyChallengePolicy, classifyResponse, isFirstPartyHost } from './verify-url.mjs';
 import { selectRecordsToReplace } from './repair-apex-dns.mjs';
 import config from '../sites.config.json' with { type: 'json' };
 
@@ -56,6 +56,11 @@ assert.equal(
   'live'
 );
 
+assert.equal(isFirstPartyHost('youneek.xyz'), true);
+assert.equal(isFirstPartyHost('henad.youneek.dev'), true);
+assert.equal(isFirstPartyHost('henad.youneek.xyz'), true);
+assert.equal(isFirstPartyHost('example.com'), false);
+
 const challenged = { challenged: true, verdict: 'live', hasPreviousRecord: true };
 assert.equal(
   applyChallengePolicy({
@@ -85,6 +90,14 @@ assert.equal(
   applyChallengePolicy({
     ...challenged,
     candidate: 'https://www.youneek.xyz/air-traffic/privacy',
+    previouslyLinked: false,
+  }),
+  'live'
+);
+assert.equal(
+  applyChallengePolicy({
+    ...challenged,
+    candidate: 'https://henad.youneek.dev/',
     previouslyLinked: false,
   }),
   'live'

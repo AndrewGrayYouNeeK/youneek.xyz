@@ -16,9 +16,15 @@ const DEAD_MARKERS = [
   'sign in · cloudflare access',
 ];
 
-// This Worker serves these hostnames. CI is often challenged on them, and a
-// challenge hides whether a new path on our own site is up.
-export const FIRST_PARTY_HOSTS = new Set(['youneek.xyz', 'www.youneek.xyz']);
+// Hostnames on Andrew's youneek.xyz and youneek.dev zones. CI is often
+// challenged or timed out on them, and that should not drop a card link.
+export const FIRST_PARTY_HOSTS = new Set(['youneek.xyz', 'www.youneek.xyz', 'youneek.dev', 'www.youneek.dev']);
+
+export function isFirstPartyHost(host) {
+  const name = String(host || '').toLowerCase();
+  if (FIRST_PARTY_HOSTS.has(name)) return true;
+  return name.endsWith('.youneek.xyz') || name.endsWith('.youneek.dev');
+}
 
 /**
  * classifyResponse treats a Cloudflare challenge as live. The sync then keeps
@@ -40,7 +46,7 @@ export function applyChallengePolicy({
   } catch {
     return 'dead';
   }
-  if (FIRST_PARTY_HOSTS.has(host)) return 'live';
+  if (isFirstPartyHost(host)) return 'live';
   return 'dead';
 }
 

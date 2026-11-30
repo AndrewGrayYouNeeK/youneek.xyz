@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { applyChallengePolicy, checkUrl } from './verify-url.mjs';
+import { applyChallengePolicy, checkUrl, isFirstPartyHost } from './verify-url.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const configPath = path.join(root, 'sites.config.json');
@@ -156,6 +156,10 @@ async function verifiedSites(urls) {
     let result = await checkUrl(candidate);
     if (result.verdict === 'inconclusive') {
       result = await checkUrl(candidate);
+    }
+    // A CI timeout on our own zone should not drop a configured product link.
+    if (result.verdict === 'inconclusive' && isFirstPartyHost(parsed.hostname)) {
+      result = { ...result, verdict: 'live' };
     }
     const verdict = applyChallengePolicy({
       candidate,

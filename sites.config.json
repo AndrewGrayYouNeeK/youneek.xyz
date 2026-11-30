@@ -19,7 +19,7 @@
     "roll10000.com currently answers with a Cloudflare Access login page and online.roll10000.com answers 404, so the verifier leaves them off. www.roll10000.com serves the game. They link automatically once they answer without a login.",
     "lillysapp.com answers with Cloudflare error 1000, so lilly-s-appYNK222 has no sites entry.",
     "youneekcare.com does not resolve, so the youneek repo has no sites entry.",
-    "Nous lives at https://nous.youneek.dev and https://nous.youneek.xyz. The old forge.youneek.dev and forge.youneek.xyz hostnames 301 there, so the card links the nous hosts rather than the redirects. w.youneek.xyz currently serves this portfolio instead of its own Worker. Death Terminal links its landing page at terminal.youneek.dev, which has downloads and install commands for Windows, macOS, and Linux (the Windows zip comes from the dt-windows-download Worker).",
+    "Henad lives at https://henad.youneek.dev and https://henad.youneek.xyz. The old nous.youneek.dev, nous.youneek.xyz, forge.youneek.dev, and forge.youneek.xyz hostnames 301 there, so the card links the henad hosts rather than the redirects. w.youneek.xyz currently serves this portfolio instead of its own Worker. Death Terminal links its landing page at terminal.youneek.dev, which has downloads and install commands for Windows, macOS, and Linux (the Windows zip comes from the dt-windows-download Worker).",
     "The Architects GM (the-architects-gm) is an owner desk, not a public project, so it has no card.",
     "apex-controlYNK222 (Apex Control) and atc222trainer (ATC222 Trainer) are extra ATC games. They stay in skipRepos so a later sync leaves them off even if the public API lists them again. YNKAIRTRAFFICGAME and unique-sky (YouNeeK Stars) stay on the site.",
     "YNKAIRTRAFFICGAME links https://youneek.xyz/air-traffic, the iPhone game page. Privacy is https://youneek.xyz/air-traffic/privacy and support is https://youneek.xyz/air-traffic/support. Those pages ship with this site. A Cloudflare challenge on youneek.xyz still counts that link as live.",
@@ -77,15 +77,15 @@
       "backImage": "/projects/original/pro-radar-neon.webp"
     },
     "Henad": {
-      "title": "Nous™",
+      "title": "Henad™",
       "description": "The architecture of understanding. Forecasts your numbers, weather, and markets, and talks back.",
       "sites": [
-        "https://nous.youneek.dev",
-        "https://nous.youneek.xyz"
+        "https://henad.youneek.dev",
+        "https://henad.youneek.xyz"
       ],
-      "image": "/projects/original/nous-wordmark.webp",
+      "image": "/projects/original/henad-wordmark.webp",
       "imageTransparent": true,
-      "backImage": "/projects/original/nous-wordmark-card.webp"
+      "backImage": "/projects/original/henad-wordmark-card.webp"
     },
     "Death-terminal-": {
       "title": "YouNeeK Death Terminal™",
@@ -98,7 +98,7 @@
     },
     "youneek-dev": {
       "title": "youneek.dev™",
-      "description": "YouNeeK tools: CloudRipper, Death Terminal, Nous, and Starlit Tracker."
+      "description": "YouNeeK tools: CloudRipper, Death Terminal, and Henad."
     },
     "youneek.xyz": {
       "title": "youneek.xyz™",

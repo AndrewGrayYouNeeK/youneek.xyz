@@ -16,25 +16,25 @@ export const REPOS = [
     "image": "/projects/original/roll10000-logo-card.jpg",
     "backImage": "/projects/original/roll10000-logo-card.jpg",
     "stars": 1,
-    "updated": "2026-11-27"
+    "updated": "2026-11-30"
   },
   {
-    "title": "Air Traffic Controller™",
-    "repoName": "YNKAIRTRAFFICGAME",
-    "description": "YNK Air Traffic is the iPhone game for this repo: a guided tutorial, thumb controls, voice clearances, and offline play. The browser build keeps radar, incidents, and scores on the device.",
+    "title": "3i-Atlas™",
+    "repoName": "3i-atlas-the-gameYNK",
+    "description": "A stealth strategy game. You are interstellar comet 3I/ATLAS and must keep your comet disguise intact across eight stages while observatories watch. Easy, Medium, and Hard modes.",
     "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/YNKAIRTRAFFICGAME",
+    "link": "https://github.com/AndrewGrayYouNeeK/3i-atlas-the-gameYNK",
     "sites": [
       {
-        "url": "https://youneek.xyz/air-traffic",
-        "label": "YNK Air Traffic™"
+        "url": "https://3iatlasgame.xyz",
+        "label": "3iatlasgame.xyz"
       }
     ],
-    "image": "/projects/ynk-air-traffic-icon.png",
-    "backImage": "/projects/ynk-air-traffic-back.jpg",
+    "image": "/projects/original/3i-atlas-logo-transparent.png",
+    "backImage": "/projects/original/3i-atlas-logo-card.jpg",
     "imageTransparent": true,
     "stars": 0,
-    "updated": "2026-11-27"
+    "updated": "2026-11-30"
   },
   {
     "title": "Henad™",
@@ -56,111 +56,7 @@ export const REPOS = [
     "backImage": "/projects/original/henad-wordmark-card.webp",
     "imageTransparent": true,
     "stars": 1,
-    "updated": "2026-11-27"
-  },
-  {
-    "title": "YouNeeK CloudRipper™",
-    "repoName": "Cloudripper",
-    "description": "One CLI for cloud waste, real spend, and safe chaos tests across AWS, GCP, and Azure. Inventories resources, reads actual spend, applies confirmed cost actions, and scales instance groups.",
-    "language": "Go",
-    "link": "https://github.com/AndrewGrayYouNeeK/Cloudripper",
-    "sites": [
-      {
-        "url": "https://cloudripper.youneek.dev",
-        "label": "cloudripper.youneek.dev"
-      }
-    ],
-    "image": "/projects/cloudripper-front.jpg",
-    "backImage": "/projects/cloudripper-back.jpg",
-    "stars": 1,
-    "updated": "2026-11-27"
-  },
-  {
-    "title": "YouNeeK Death Terminal™",
-    "repoName": "Death-terminal-",
-    "description": "A brutalist, GPU-accelerated terminal with AI command suggestions, Vulkan rendering, SSH, and Lua config. The card links the landing page, with downloads and install commands for Windows, macOS, and Linux.",
-    "language": "Zig",
-    "link": "https://github.com/AndrewGrayYouNeeK/Death-terminal-",
-    "sites": [
-      {
-        "url": "https://terminal.youneek.dev",
-        "label": "terminal.youneek.dev"
-      }
-    ],
-    "image": "/projects/original/death-terminal.jpg",
-    "backImage": "/projects/original/death-terminal.jpg",
-    "stars": 1,
-    "updated": "2026-11-27"
-  },
-  {
-    "title": "YouNeeK Pro Radar™",
-    "repoName": "youneekproradarBABY",
-    "description": "Military-style NEXRAD radar and severe-weather tracker: live radar mosaics, NWS alert overlays, NOAA weather radio, and a one-tap shelter SMS to your contacts.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneekproradarBABY",
-    "sites": [
-      {
-        "url": "https://youneekproradar.com",
-        "label": "youneekproradar.com"
-      }
-    ],
-    "image": "/projects/original/pro-radar-neon.webp",
-    "backImage": "/projects/original/pro-radar-neon.webp",
-    "stars": 0,
-    "updated": "2026-11-27"
-  },
-  {
-    "title": "YouNeeK Pro Radar™ (YNK222)",
-    "repoName": "youneek-pro-radarYNK222",
-    "description": "The Pro Radar weather app on its own: radar, a 3D globe, forecasts, lightning, hurricanes, wildfires, NOAA radio, and emergency SMS drafts.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneek-pro-radarYNK222",
-    "sites": [
-      {
-        "url": "https://youneek-pro-radarynk222.youneekartifacts.workers.dev",
-        "label": "youneek-pro-radarynk222.youneekartifacts.workers.dev"
-      }
-    ],
-    "image": "/projects/pro-radar-ynk222-front.jpg",
-    "backImage": "/projects/pro-radar-ynk222-back.jpg",
-    "stars": 1,
-    "updated": "2026-11-27"
-  },
-  {
-    "title": "YouNeeK Time™",
-    "repoName": "YouNeeKTimeTheFinalBoss",
-    "description": "A dark, minimal clock for the web with a custom clock face, hourly sound, and a live moon phase. Has an Apple Watch app. Runs fully in the browser.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/YouNeeKTimeTheFinalBoss",
-    "sites": [
-      {
-        "url": "https://youneektime.com",
-        "label": "youneektime.com"
-      }
-    ],
-    "image": "/projects/original/youneek-time-watch.jpg",
-    "backImage": "/projects/original/youneek-time-watch.jpg",
-    "imageContain": true,
-    "stars": 1,
-    "updated": "2026-11-27"
-  },
-  {
-    "title": "3i-Atlas™",
-    "repoName": "3i-atlas-the-gameYNK",
-    "description": "A stealth strategy game. You are interstellar comet 3I/ATLAS and must keep your comet disguise intact across eight stages while observatories watch. Easy, Medium, and Hard modes.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/3i-atlas-the-gameYNK",
-    "sites": [
-      {
-        "url": "https://3iatlasgame.xyz",
-        "label": "3iatlasgame.xyz"
-      }
-    ],
-    "image": "/projects/original/3i-atlas-logo-transparent.png",
-    "backImage": "/projects/original/3i-atlas-logo-card.jpg",
-    "imageTransparent": true,
-    "stars": 0,
-    "updated": "2026-11-26"
+    "updated": "2026-11-30"
   },
   {
     "title": "Used Artifacts™",
@@ -178,7 +74,111 @@ export const REPOS = [
     "backImage": "/projects/original/used-artifacts-logo-card.jpg",
     "imageTransparent": true,
     "stars": 0,
-    "updated": "2026-10-30"
+    "updated": "2026-11-30"
+  },
+  {
+    "title": "YouNeeK CloudRipper™",
+    "repoName": "Cloudripper",
+    "description": "One CLI for cloud waste, real spend, and safe chaos tests across AWS, GCP, and Azure. Inventories resources, reads actual spend, applies confirmed cost actions, and scales instance groups.",
+    "language": "Go",
+    "link": "https://github.com/AndrewGrayYouNeeK/Cloudripper",
+    "sites": [
+      {
+        "url": "https://cloudripper.youneek.dev",
+        "label": "cloudripper.youneek.dev"
+      }
+    ],
+    "image": "/projects/cloudripper-front.jpg",
+    "backImage": "/projects/cloudripper-back.jpg",
+    "stars": 1,
+    "updated": "2026-11-30"
+  },
+  {
+    "title": "YouNeeK Death Terminal™",
+    "repoName": "Death-terminal-",
+    "description": "A brutalist, GPU-accelerated terminal with AI command suggestions, Vulkan rendering, SSH, and Lua config. The card links the landing page, with downloads and install commands for Windows, macOS, and Linux.",
+    "language": "Zig",
+    "link": "https://github.com/AndrewGrayYouNeeK/Death-terminal-",
+    "sites": [
+      {
+        "url": "https://terminal.youneek.dev",
+        "label": "terminal.youneek.dev"
+      }
+    ],
+    "image": "/projects/original/death-terminal.jpg",
+    "backImage": "/projects/original/death-terminal.jpg",
+    "stars": 1,
+    "updated": "2026-11-30"
+  },
+  {
+    "title": "YouNeeK Pro Radar™",
+    "repoName": "youneekproradarBABY",
+    "description": "Military-style NEXRAD radar and severe-weather tracker: live radar mosaics, NWS alert overlays, NOAA weather radio, and a one-tap shelter SMS to your contacts.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneekproradarBABY",
+    "sites": [
+      {
+        "url": "https://youneekproradar.com",
+        "label": "youneekproradar.com"
+      }
+    ],
+    "image": "/projects/original/pro-radar-neon.webp",
+    "backImage": "/projects/original/pro-radar-neon.webp",
+    "stars": 0,
+    "updated": "2026-11-30"
+  },
+  {
+    "title": "YouNeeK Pro Radar™ (YNK222)",
+    "repoName": "youneek-pro-radarYNK222",
+    "description": "The Pro Radar weather app on its own: radar, a 3D globe, forecasts, lightning, hurricanes, wildfires, NOAA radio, and emergency SMS drafts.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneek-pro-radarYNK222",
+    "sites": [
+      {
+        "url": "https://youneek-pro-radarynk222.youneekartifacts.workers.dev",
+        "label": "youneek-pro-radarynk222.youneekartifacts.workers.dev"
+      }
+    ],
+    "image": "/projects/pro-radar-ynk222-front.jpg",
+    "backImage": "/projects/pro-radar-ynk222-back.jpg",
+    "stars": 1,
+    "updated": "2026-11-30"
+  },
+  {
+    "title": "YouNeeK Time™",
+    "repoName": "YouNeeKTimeTheFinalBoss",
+    "description": "A dark, minimal clock for the web with a custom clock face, hourly sound, and a live moon phase. Has an Apple Watch app. Runs fully in the browser.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/YouNeeKTimeTheFinalBoss",
+    "sites": [
+      {
+        "url": "https://youneektime.com",
+        "label": "youneektime.com"
+      }
+    ],
+    "image": "/projects/original/youneek-time-watch.jpg",
+    "backImage": "/projects/original/youneek-time-watch.jpg",
+    "imageContain": true,
+    "stars": 1,
+    "updated": "2026-11-30"
+  },
+  {
+    "title": "Air Traffic Controller™",
+    "repoName": "YNKAIRTRAFFICGAME",
+    "description": "YNK Air Traffic is the iPhone game for this repo: a guided tutorial, thumb controls, voice clearances, and offline play. The browser build keeps radar, incidents, and scores on the device.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/YNKAIRTRAFFICGAME",
+    "sites": [
+      {
+        "url": "https://youneek.xyz/air-traffic",
+        "label": "YNK Air Traffic™"
+      }
+    ],
+    "image": "/projects/ynk-air-traffic-icon.png",
+    "backImage": "/projects/ynk-air-traffic-back.jpg",
+    "imageTransparent": true,
+    "stars": 0,
+    "updated": "2026-11-27"
   },
   {
     "title": "The Architects™",
@@ -235,6 +235,18 @@ export const REPOS = [
     "updated": "2026-10-29"
   },
   {
+    "title": "YouNeeK Satellite Tracker™",
+    "repoName": "youneek-satellite-tracker",
+    "description": "Live 3D globe of satellite positions from CelesTrak orbital data: Starlink, the ISS, GPS, and more, with time simulation, search, and an AR mode.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneek-satellite-tracker",
+    "sites": [],
+    "image": "",
+    "backImage": "",
+    "stars": 0,
+    "updated": "2026-11-30"
+  },
+  {
     "title": "youneek.dev™",
     "repoName": "youneek-dev",
     "description": "YouNeeK tools: CloudRipper, Death Terminal, and Henad.",
@@ -244,7 +256,7 @@ export const REPOS = [
     "image": "",
     "backImage": "",
     "stars": 0,
-    "updated": "2026-11-27"
+    "updated": "2026-11-30"
   },
   {
     "title": "youneek.xyz™",
@@ -256,7 +268,7 @@ export const REPOS = [
     "image": "",
     "backImage": "",
     "stars": 1,
-    "updated": "2026-11-27"
+    "updated": "2026-11-30"
   },
   {
     "title": "Unique Sky™",
@@ -276,18 +288,6 @@ export const REPOS = [
     "description": "Personal macOS-first web browser built with Tauri v3 and the official Chromium Embedded Framework runtime.",
     "language": "Rust",
     "link": "https://github.com/AndrewGrayYouNeeK/personal-browser",
-    "sites": [],
-    "image": "",
-    "backImage": "",
-    "stars": 0,
-    "updated": "2026-11-11"
-  },
-  {
-    "title": "YouNeeK Satellite Tracker™",
-    "repoName": "youneek-satellite-tracker",
-    "description": "Live 3D globe of satellite positions from CelesTrak orbital data: Starlink, the ISS, GPS, and more, with time simulation, search, and an AR mode.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneek-satellite-tracker",
     "sites": [],
     "image": "",
     "backImage": "",

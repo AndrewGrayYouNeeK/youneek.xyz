@@ -153,13 +153,13 @@ assert.deepEqual(siteUrls('3i-atlas-the-gameYNK'), ['https://3iatlasgame.xyz']);
 assert.deepEqual(siteUrls('YouNeeKTimeTheFinalBoss'), ['https://youneektime.com']);
 assert.deepEqual(siteUrls('youneekproradarBABY'), ['https://youneekproradar.com']);
 assert.deepEqual(siteUrls('Henad'), [
-  'https://nous.youneek.dev',
-  'https://nous.youneek.xyz',
+  'https://henad.youneek.dev',
+  'https://henad.youneek.xyz',
 ]);
-assert.equal(byName['Henad'].title, 'Nous');
+assert.equal(byName['Henad'].title, 'Henad™');
 assert.match(byName['Henad'].description, /The architecture of understanding/);
-assert.equal(byName['Nous'], undefined, 'GitHub repo Nous was renamed to Henad; the card title stays Nous');
-assert.equal(byName['Real-Neural-Forge'], undefined, 'Real-Neural-Forge was renamed to Nous');
+assert.equal(byName['Nous'], undefined, 'GitHub repo Nous was renamed to Henad');
+assert.equal(byName['Real-Neural-Forge'], undefined, 'Real-Neural-Forge was renamed to Henad');
 assert.deepEqual(siteUrls('lilly-s-appYNK222'), []);
 assert.deepEqual(siteUrls('youneek'), []);
 assert.deepEqual(siteUrls('youneek-time'), [
@@ -169,7 +169,7 @@ assert.equal(byName['youneek-time'].sites[0].label, 'App Store');
 assert.deepEqual(siteUrls('youneek-pro-radar'), []);
 assert.deepEqual(siteUrls('Death-terminal-'), ['https://terminal.youneek.dev']);
 assert.equal(byName['Death-terminal-'].sites[0].label, 'terminal.youneek.dev');
-assert.equal(byName['Death-terminal-'].title, 'YouNeeK Death Terminal');
+assert.equal(byName['Death-terminal-'].title, 'YouNeeK Death Terminal™');
 assert.match(byName['Death-terminal-'].description, /Vulkan/);
 
 const blob = JSON.stringify({ REPOS, LIVE_DEMOS });
@@ -180,6 +180,8 @@ for (const forbidden of [
   'youneekcare.com',
   'forge.youneek.xyz',
   'forge.youneek.dev',
+  'nous.youneek.xyz',
+  'nous.youneek.dev',
   'real-neural-forge-api.youneekartifacts.workers.dev',
   'Real-Neural-Forge',
   'Real Neural Forge',
@@ -263,9 +265,9 @@ assert.equal(byName['10000TheFinalBoss'].image, '/projects/original/roll10000-lo
 assert.equal(byName['10000TheFinalBoss'].backImage, '/projects/original/roll10000-logo-card.jpg');
 assert.equal(byName['used-artifacts'].image, '/projects/original/used-artifacts-logo.png', 'Used Artifacts uses the official transparent logo');
 assert.equal(byName['used-artifacts'].imageTransparent, true);
-assert.equal(byName['Henad'].image, '/projects/original/nous-wordmark.webp');
-assert.equal(byName['Henad'].imageTransparent, true, 'Nous card renders the wordmark with no fill behind the logo');
-assert.equal(byName['Henad'].backImage, '/projects/original/nous-wordmark-card.webp');
+assert.equal(byName['Henad'].image, '/projects/original/henad-wordmark.webp');
+assert.equal(byName['Henad'].imageTransparent, true, 'Henad card uses the temporary HENAD text wordmark');
+assert.equal(byName['Henad'].backImage, '/projects/original/henad-wordmark-card.webp');
 assert.equal(byName['used-artifacts'].backImage, '/projects/original/used-artifacts-logo-card.jpg');
 assert.deepEqual(siteUrls('used-artifacts'), ['https://usedartifacts.com']);
 assert.match(byName['used-artifacts'].description, /coming soon/i);
@@ -277,14 +279,14 @@ assert.equal(config.repos['apex-controlYNK222'], undefined);
 assert.equal(config.repos.atc222trainer, undefined);
 assert.ok(config.skipRepos.includes('apex-controlYNK222'));
 assert.ok(config.skipRepos.includes('atc222trainer'));
-assert.equal(byName.YNKAIRTRAFFICGAME.title, 'Air Traffic Controller');
+assert.equal(byName.YNKAIRTRAFFICGAME.title, 'Air Traffic Controller™');
 assert.deepEqual(siteUrls('YNKAIRTRAFFICGAME'), ['https://youneek.xyz/air-traffic']);
-assert.equal(byName.YNKAIRTRAFFICGAME.sites[0].label, 'YNK Air Traffic');
+assert.equal(byName.YNKAIRTRAFFICGAME.sites[0].label, 'YNK Air Traffic™');
 assert.equal(byName.YNKAIRTRAFFICGAME.image, '/projects/ynk-air-traffic-icon.png');
 assert.equal(byName.YNKAIRTRAFFICGAME.backImage, '/projects/ynk-air-traffic-back.jpg');
 assert.equal(byName.YNKAIRTRAFFICGAME.imageTransparent, true);
 assert.match(byName.YNKAIRTRAFFICGAME.description, /offline play/);
-assert.equal(byName['unique-sky'].title, 'Unique Sky');
+assert.equal(byName['unique-sky'].title, 'Unique Sky™');
 assert.match(byName['unique-sky'].description, /YouneeK Stars/);
 assert.ok(config.repos.YNKAIRTRAFFICGAME);
 assert.ok(config.repos['unique-sky']);
@@ -294,7 +296,7 @@ for (const name of ['YouNeeKTimeTheFinalBoss', 'youneek-time']) {
   assert.equal(byName[name].imageContain, true, `${name} contains the watch logo so the full YouNeeK wordmark stays visible`);
 }
 assert.match(card, /imageContain/, 'ProjectCard must honor imageContain for full wordmark visibility');
-assert.equal(byName.Cloudripper.title, 'YouNeeK CloudRipper');
+assert.equal(byName.Cloudripper.title, 'YouNeeK CloudRipper™');
 assert.equal(byName.Cloudripper.image, '/projects/cloudripper-front.jpg', 'CloudRipper card uses the YouNeeK CloudRipper logo');
 assert.equal(byName.Cloudripper.backImage, '/projects/cloudripper-back.jpg');
 for (const name of ['youneekproradarBABY', 'youneek-pro-radar']) {

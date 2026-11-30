@@ -2,7 +2,7 @@
 // Edit sites.config.json to add a repository site, then run npm run sync:repos.
 export const REPOS = [
   {
-    "title": "10,000 The Final Boss",
+    "title": "10,000 The Final Boss™",
     "repoName": "10000TheFinalBoss",
     "description": "YouNeeK 10,000, a dice game with local multiplayer, story mode, a shop, and progression. Runs entirely in the browser with no account or backend.",
     "language": "JavaScript",
@@ -19,7 +19,7 @@ export const REPOS = [
     "updated": "2026-11-27"
   },
   {
-    "title": "Air Traffic Controller",
+    "title": "Air Traffic Controller™",
     "repoName": "YNKAIRTRAFFICGAME",
     "description": "YNK Air Traffic is the iPhone game for this repo: a guided tutorial, thumb controls, voice clearances, and offline play. The browser build keeps radar, incidents, and scores on the device.",
     "language": "JavaScript",
@@ -27,7 +27,7 @@ export const REPOS = [
     "sites": [
       {
         "url": "https://youneek.xyz/air-traffic",
-        "label": "YNK Air Traffic"
+        "label": "YNK Air Traffic™"
       }
     ],
     "image": "/projects/ynk-air-traffic-icon.png",
@@ -37,29 +37,29 @@ export const REPOS = [
     "updated": "2026-11-27"
   },
   {
-    "title": "Nous",
+    "title": "Henad™",
     "repoName": "Henad",
     "description": "The architecture of understanding. Forecasts your numbers, weather, and markets, and talks back.",
     "language": "Python",
     "link": "https://github.com/AndrewGrayYouNeeK/Henad",
     "sites": [
       {
-        "url": "https://nous.youneek.dev",
-        "label": "nous.youneek.dev"
+        "url": "https://henad.youneek.dev",
+        "label": "henad.youneek.dev"
       },
       {
-        "url": "https://nous.youneek.xyz",
-        "label": "nous.youneek.xyz"
+        "url": "https://henad.youneek.xyz",
+        "label": "henad.youneek.xyz"
       }
     ],
-    "image": "/projects/original/nous-wordmark.webp",
-    "backImage": "/projects/original/nous-wordmark-card.webp",
+    "image": "/projects/original/henad-wordmark.webp",
+    "backImage": "/projects/original/henad-wordmark-card.webp",
     "imageTransparent": true,
     "stars": 1,
     "updated": "2026-11-27"
   },
   {
-    "title": "YouNeeK CloudRipper",
+    "title": "YouNeeK CloudRipper™",
     "repoName": "Cloudripper",
     "description": "One CLI for cloud waste, real spend, and safe chaos tests across AWS, GCP, and Azure. Inventories resources, reads actual spend, applies confirmed cost actions, and scales instance groups.",
     "language": "Go",
@@ -76,7 +76,7 @@ export const REPOS = [
     "updated": "2026-11-27"
   },
   {
-    "title": "YouNeeK Death Terminal",
+    "title": "YouNeeK Death Terminal™",
     "repoName": "Death-terminal-",
     "description": "A brutalist, GPU-accelerated terminal with AI command suggestions, Vulkan rendering, SSH, and Lua config. The card links the landing page, with downloads and install commands for Windows, macOS, and Linux.",
     "language": "Zig",
@@ -93,7 +93,7 @@ export const REPOS = [
     "updated": "2026-11-27"
   },
   {
-    "title": "YouNeeK Pro Radar",
+    "title": "YouNeeK Pro Radar™",
     "repoName": "youneekproradarBABY",
     "description": "Military-style NEXRAD radar and severe-weather tracker: live radar mosaics, NWS alert overlays, NOAA weather radio, and a one-tap shelter SMS to your contacts.",
     "language": "JavaScript",
@@ -110,7 +110,7 @@ export const REPOS = [
     "updated": "2026-11-27"
   },
   {
-    "title": "YouNeeK Pro Radar (YNK222)",
+    "title": "YouNeeK Pro Radar™ (YNK222)",
     "repoName": "youneek-pro-radarYNK222",
     "description": "The Pro Radar weather app on its own: radar, a 3D globe, forecasts, lightning, hurricanes, wildfires, NOAA radio, and emergency SMS drafts.",
     "language": "JavaScript",
@@ -127,7 +127,7 @@ export const REPOS = [
     "updated": "2026-11-27"
   },
   {
-    "title": "YouNeeK Time",
+    "title": "YouNeeK Time™",
     "repoName": "YouNeeKTimeTheFinalBoss",
     "description": "A dark, minimal clock for the web with a custom clock face, hourly sound, and a live moon phase. Has an Apple Watch app. Runs fully in the browser.",
     "language": "JavaScript",
@@ -145,7 +145,7 @@ export const REPOS = [
     "updated": "2026-11-27"
   },
   {
-    "title": "3i-Atlas",
+    "title": "3i-Atlas™",
     "repoName": "3i-atlas-the-gameYNK",
     "description": "A stealth strategy game. You are interstellar comet 3I/ATLAS and must keep your comet disguise intact across eight stages while observatories watch. Easy, Medium, and Hard modes.",
     "language": "JavaScript",
@@ -163,7 +163,7 @@ export const REPOS = [
     "updated": "2026-11-26"
   },
   {
-    "title": "Used Artifacts",
+    "title": "Used Artifacts™",
     "repoName": "used-artifacts",
     "description": "A marketplace for buying and selling used artifacts, with ID-verified sellers, signed provenance statements, payment held until delivery, and the Beta Founder badge program. The live site is coming soon.",
     "language": "TypeScript",
@@ -181,7 +181,7 @@ export const REPOS = [
     "updated": "2026-10-30"
   },
   {
-    "title": "The Architects",
+    "title": "The Architects™",
     "repoName": "the-architects",
     "description": "A satirical strategy game built in Godot. You run a fictional shadow faction through human vessels from 2031 to the horizon, keeping Belief high and Heat low.",
     "language": "Godot",
@@ -199,7 +199,7 @@ export const REPOS = [
     "extra": true
   },
   {
-    "title": "YouNeeK Calendar",
+    "title": "YouNeeK Calendar™",
     "repoName": "youneek-calendar",
     "description": "A calendar with a month grid, moon phases, a list of new and full moons, a Roman March-first month order toggle, and a birthday panel with astrology reference tables.",
     "language": "JavaScript",
@@ -217,7 +217,7 @@ export const REPOS = [
     "extra": true
   },
   {
-    "title": "YouNeeK Time (earlier)",
+    "title": "YouNeeK Time™ (earlier)",
     "repoName": "youneek-time",
     "description": "Earlier YouNeeK Time build: a dark, minimal world clock with a widget mode and display settings. The live site is YouNeeK Time.",
     "language": "JavaScript",
@@ -235,9 +235,9 @@ export const REPOS = [
     "updated": "2026-10-29"
   },
   {
-    "title": "youneek dev",
+    "title": "youneek.dev™",
     "repoName": "youneek-dev",
-    "description": "YouNeeK tools: CloudRipper, Death Terminal, Nous, and Starlit Tracker.",
+    "description": "YouNeeK tools: CloudRipper, Death Terminal, and Henad.",
     "language": "HTML",
     "link": "https://github.com/AndrewGrayYouNeeK/youneek-dev",
     "sites": [],
@@ -247,7 +247,7 @@ export const REPOS = [
     "updated": "2026-11-27"
   },
   {
-    "title": "youneek.xyz",
+    "title": "youneek.xyz™",
     "repoName": "youneek.xyz",
     "description": "This portfolio. A cyberpunk page with one card per public GitHub repo. A card shows a site link only after the URL answers; otherwise it shows TV static.",
     "language": "JavaScript",
@@ -259,7 +259,7 @@ export const REPOS = [
     "updated": "2026-11-27"
   },
   {
-    "title": "Unique Sky",
+    "title": "Unique Sky™",
     "repoName": "unique-sky",
     "description": "YouneeK Stars, an AR star-naming app: pan the night sky, claim stars with symbolic ownership, do daily sky hunts, and browse a star map with a leaderboard.",
     "language": "JavaScript",
@@ -271,7 +271,7 @@ export const REPOS = [
     "updated": "2026-11-13"
   },
   {
-    "title": "personal browser",
+    "title": "personal browser™",
     "repoName": "personal-browser",
     "description": "Personal macOS-first web browser built with Tauri v3 and the official Chromium Embedded Framework runtime.",
     "language": "Rust",
@@ -283,7 +283,7 @@ export const REPOS = [
     "updated": "2026-11-11"
   },
   {
-    "title": "YouNeeK Satellite Tracker",
+    "title": "YouNeeK Satellite Tracker™",
     "repoName": "youneek-satellite-tracker",
     "description": "Live 3D globe of satellite positions from CelesTrak orbital data: Starlink, the ISS, GPS, and more, with time simulation, search, and an AR mode.",
     "language": "JavaScript",
@@ -295,7 +295,7 @@ export const REPOS = [
     "updated": "2026-11-11"
   },
   {
-    "title": "Lilly's App",
+    "title": "Lilly's App™",
     "repoName": "lilly-s-appYNK222",
     "description": "A family chore and rewards app built with React, Vite, and Supabase. Parents create chores, approve submissions, and manage allowances.",
     "language": "JavaScript",
@@ -307,7 +307,7 @@ export const REPOS = [
     "updated": "2026-10-29"
   },
   {
-    "title": "Project Alpha",
+    "title": "Project Alpha™",
     "repoName": "Project-Alpha",
     "description": "A self-hosted real-time full-stack starter: React + Vite client, Node/Express API, Redis, and Server-Sent Events, run together with Docker Compose.",
     "language": "TypeScript",
@@ -319,7 +319,7 @@ export const REPOS = [
     "updated": "2026-10-29"
   },
   {
-    "title": "YouNeeK Care",
+    "title": "YouNeeK Care™",
     "repoName": "youneek",
     "description": "Landing page for the YouNeeK crypto token: mission, transparency, impact, roadmap, a swap widget, staking, donations, and a how-to-buy guide.",
     "language": "JavaScript",
@@ -331,7 +331,7 @@ export const REPOS = [
     "updated": "2026-10-29"
   },
   {
-    "title": "YouNeeK Pro Radar (earlier)",
+    "title": "YouNeeK Pro Radar™ (earlier)",
     "repoName": "youneek-pro-radar",
     "description": "Earlier copy of Pro Radar: NEXRAD radar mosaics, NWS alert overlays, NOAA weather radio, and a shelter SMS button. The live site is YouNeeK Pro Radar.",
     "language": "JavaScript",
@@ -343,7 +343,7 @@ export const REPOS = [
     "updated": "2026-10-29"
   },
   {
-    "title": "YouNeeK Dashboard",
+    "title": "YouNeeK Dashboard™",
     "repoName": "YouNeeK-Dashboard",
     "description": "Personal Vite + React + TypeScript dashboard that reads repo counts, language mix, and push activity from the GitHub API and lists YouNeeK products.",
     "language": "TypeScript",
@@ -355,7 +355,7 @@ export const REPOS = [
     "updated": "2026-10-03"
   },
   {
-    "title": "Bison Earth",
+    "title": "Bison Earth™",
     "repoName": "bison-earth-plum-bird",
     "description": "An app-builder workspace (Vite, server code, auth, database migrations) that contains the INHABIT game from REMNANT. No README.",
     "language": "JavaScript",
@@ -367,7 +367,7 @@ export const REPOS = [
     "updated": "2026-09-16"
   },
   {
-    "title": "REMNANT",
+    "title": "REMNANT™",
     "repoName": "remnant",
     "description": "A 1947 stealth game. You are a crashed mind that inhabits machines such as crates, radios, and a jeep battery, dodging flashlight cones to transmit a signal before dawn.",
     "language": "TypeScript",
@@ -379,7 +379,7 @@ export const REPOS = [
     "updated": "2026-09-16"
   },
   {
-    "title": "Multitent",
+    "title": "Multitent™",
     "repoName": "multitent",
     "description": "A Cloudflare Worker that creates a Workers for Platforms dispatch namespace, deploys Workers into it, and routes each one under its own path.",
     "language": "TypeScript",
@@ -391,7 +391,7 @@ export const REPOS = [
     "updated": "2026-08-27"
   },
   {
-    "title": "YouNeeK Vibe Code",
+    "title": "YouNeeK Vibe Code™",
     "repoName": "youneekvibecode",
     "description": "YouNeeK fork of Cloudflare VibeSDK, an open-source platform where an AI agent builds and deploys full-stack apps on Cloudflare.",
     "language": "TypeScript",
@@ -403,7 +403,7 @@ export const REPOS = [
     "updated": "2026-08-20"
   },
   {
-    "title": "Calculator",
+    "title": "Calculator™",
     "repoName": "Calculator-",
     "description": "Savage Calculator: a React calculator with scientific functions, mathjs expression parsing, live preview, and a history you can reuse with Ans.",
     "language": "JavaScript",
@@ -415,7 +415,7 @@ export const REPOS = [
     "updated": "2026-05-12"
   },
   {
-    "title": "CryptoVault",
+    "title": "CryptoVault™",
     "repoName": "CryptoVault",
     "description": "A browser dashboard for tracking crypto holdings: total value, 24h gain or loss, and an add-asset form. The repo also has a Rust wasm-bindgen library.",
     "language": "HTML",

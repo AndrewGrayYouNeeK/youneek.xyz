@@ -30,7 +30,7 @@ const SHOTS = [
     src: '/air-traffic/airport.jpg',
     width: 1600,
     height: 738,
-    alt: 'Airport select in YNK Air Traffic, with a guided mission button and Los Angeles International marked easy.',
+    alt: 'Airport select in YNK Air Traffic™, with a guided mission button and Los Angeles International marked easy.',
     caption: 'Pick an airport. The first shift is a guided lesson.',
   },
   {
@@ -45,7 +45,7 @@ const SHOTS = [
 export default function AirTraffic() {
   return (
     <AirTrafficFrame
-      title="YNK Air Traffic — YouNeeK"
+      title="YNK Air Traffic™ — YouNeeK™"
       description="YNK Air Traffic is YouNeeK's iPhone air traffic control game. A guided tutorial, thumb controls, voice clearances, and offline play. Coming soon to TestFlight and the App Store."
       path="/air-traffic"
     >
@@ -55,14 +55,14 @@ export default function AirTraffic() {
             src="/air-traffic/icon.png"
             width={1024}
             height={1024}
-            alt="YNK Air Traffic app icon, a radar scope with the letters YNK."
+            alt="YNK Air Traffic™ app icon, a radar scope with the letters YNK."
             fetchPriority="high"
             className="h-32 w-32 rounded-[22%] shadow-[0_0_48px_hsl(120_80%_40%/0.35)] sm:h-44 sm:w-44"
           />
           <div className="max-w-xl text-center sm:text-left">
-            <p className="font-mono text-xs tracking-[0.35em] text-primary/70">YOUNEEK</p>
+            <p className="font-mono text-xs tracking-[0.35em] text-primary/70">YOUNEEK™</p>
             <h1 className="mt-3 font-heading text-4xl font-black leading-none tracking-tight text-primary sm:text-6xl">
-              YNK Air Traffic
+              YNK Air Traffic™
             </h1>
             <p className="mt-4 font-mono text-lg text-foreground sm:text-xl">Speak clearances. Land planes.</p>
             <p className="mt-4 font-mono text-sm leading-relaxed text-muted-foreground sm:text-base">

@@ -1,4 +1,4 @@
-# YouNeeK.xyz
+# YouNeeK™.xyz
 
 Personal portfolio site for Andrew Gray ([@AndrewGrayYouNeeK](https://github.com/AndrewGrayYouNeeK)).
 

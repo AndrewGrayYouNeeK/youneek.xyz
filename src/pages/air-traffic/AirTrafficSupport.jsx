@@ -6,7 +6,7 @@ const ISSUES_URL = 'https://github.com/AndrewGrayYouNeeK/YNKAIRTRAFFICGAME/issue
 export default function AirTrafficSupport() {
   return (
     <AirTrafficFrame
-      title="Support — YNK Air Traffic"
+      title="Support — YNK Air Traffic™"
       description="Support for YNK Air Traffic, the YouNeeK iPhone air traffic control game. Contact Andrew Gray through GitHub issues on the game repository."
       path="/air-traffic/support"
     >
@@ -17,7 +17,7 @@ export default function AirTrafficSupport() {
 
         <div className="mt-8 space-y-4 font-mono text-sm leading-relaxed text-foreground/90 sm:text-base">
           <p>
-            YNK Air Traffic is a YouNeeK game by Andrew Gray. The iPhone bundle id is{' '}
+            YNK Air Traffic™ is a YouNeeK™ game by Andrew Gray. The iPhone bundle id is{' '}
             <span className="text-primary">com.youneek.airtraffic</span>.
           </p>
           <p>

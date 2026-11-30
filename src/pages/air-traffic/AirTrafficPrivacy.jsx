@@ -6,14 +6,14 @@ const SUPPORT_ISSUE_URL = 'https://github.com/AndrewGrayYouNeeK/YNKAIRTRAFFICGAM
 export default function AirTrafficPrivacy() {
   return (
     <AirTrafficFrame
-      title="Privacy Policy — YNK Air Traffic"
+      title="Privacy Policy — YNK Air Traffic™"
       description="YNK Air Traffic privacy policy. YouNeeK collects no personal data. The microphone and speech recognition stay on the device and are used only when you tap the mic to give a clearance."
       path="/air-traffic/privacy"
     >
       <article className="mx-auto max-w-2xl px-4 py-10 sm:py-14">
         <p className="font-mono text-xs tracking-[0.35em] text-primary/70">YOUNEEK</p>
         <h1 className="mt-3 font-heading text-3xl font-bold text-primary sm:text-4xl">
-          YNK Air Traffic privacy policy
+          YNK Air Traffic™ privacy policy
         </h1>
         <p className="mt-4 font-mono text-sm text-muted-foreground">Effective date: November 10, 2026</p>
         <p className="mt-2 break-all font-mono text-xs text-muted-foreground">https://youneek.xyz/air-traffic/privacy</p>

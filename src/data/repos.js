@@ -235,6 +235,18 @@ export const REPOS = [
     "updated": "2026-10-29"
   },
   {
+    "title": "youneek.xyz™",
+    "repoName": "youneek.xyz",
+    "description": "This portfolio. A cyberpunk page with one card per public GitHub repo. A card shows a site link only after the URL answers; otherwise it shows TV static.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneek.xyz",
+    "sites": [],
+    "image": "",
+    "backImage": "",
+    "stars": 1,
+    "updated": "2026-12-02"
+  },
+  {
     "title": "YouNeeK Satellite Tracker™",
     "repoName": "youneek-satellite-tracker",
     "description": "Live 3D globe of satellite positions from CelesTrak orbital data: Starlink, the ISS, GPS, and more, with time simulation, search, and an AR mode.",
@@ -256,18 +268,6 @@ export const REPOS = [
     "image": "",
     "backImage": "",
     "stars": 0,
-    "updated": "2026-11-30"
-  },
-  {
-    "title": "youneek.xyz™",
-    "repoName": "youneek.xyz",
-    "description": "This portfolio. A cyberpunk page with one card per public GitHub repo. A card shows a site link only after the URL answers; otherwise it shows TV static.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneek.xyz",
-    "sites": [],
-    "image": "",
-    "backImage": "",
-    "stars": 1,
     "updated": "2026-11-30"
   },
   {

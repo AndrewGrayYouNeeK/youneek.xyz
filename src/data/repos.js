@@ -21,7 +21,7 @@ export const REPOS = [
     "backImage": "/projects/original/henad-wordmark-card.webp",
     "imageTransparent": true,
     "stars": 1,
-    "updated": "2026-12-07"
+    "updated": "2026-12-08"
   },
   {
     "title": "YouNeeK Pro Radar™ (YNK222)",
@@ -38,7 +38,7 @@ export const REPOS = [
     "image": "/projects/pro-radar-ynk222-front.jpg",
     "backImage": "/projects/pro-radar-ynk222-back.jpg",
     "stars": 1,
-    "updated": "2026-12-06"
+    "updated": "2026-12-08"
   },
   {
     "title": "Used Artifacts™",
@@ -244,7 +244,7 @@ export const REPOS = [
     "image": "",
     "backImage": "",
     "stars": 1,
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   {
     "title": "YouNeeK Satellite Tracker™",

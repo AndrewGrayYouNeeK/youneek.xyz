@@ -2,40 +2,6 @@
 // Edit sites.config.json to add a repository site, then run npm run sync:repos.
 export const REPOS = [
   {
-    "title": "YouNeeK Death Terminal™",
-    "repoName": "Death-terminal-",
-    "description": "A brutalist, GPU-accelerated terminal with AI command suggestions, Vulkan rendering, SSH, and Lua config. The card links the landing page, with downloads and install commands for Windows, macOS, and Linux.",
-    "language": "Zig",
-    "link": "https://github.com/AndrewGrayYouNeeK/Death-terminal-",
-    "sites": [
-      {
-        "url": "https://terminal.youneek.dev",
-        "label": "terminal.youneek.dev"
-      }
-    ],
-    "image": "/projects/original/death-terminal.jpg",
-    "backImage": "/projects/original/death-terminal.jpg",
-    "stars": 1,
-    "updated": "2026-12-09"
-  },
-  {
-    "title": "YouNeeK Pro Radar™ (YNK222)",
-    "repoName": "youneek-pro-radarYNK222",
-    "description": "The Pro Radar weather app on its own: radar, a 3D globe, forecasts, lightning, hurricanes, wildfires, NOAA radio, and emergency SMS drafts.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneek-pro-radarYNK222",
-    "sites": [
-      {
-        "url": "https://youneek-pro-radarynk222.youneekartifacts.workers.dev",
-        "label": "youneek-pro-radarynk222.youneekartifacts.workers.dev"
-      }
-    ],
-    "image": "/projects/pro-radar-ynk222-front.jpg",
-    "backImage": "/projects/pro-radar-ynk222-back.jpg",
-    "stars": 1,
-    "updated": "2026-12-09"
-  },
-  {
     "title": "Henad™",
     "repoName": "Henad",
     "description": "The architecture of understanding. Forecasts your numbers, weather, and markets, and talks back.",
@@ -55,7 +21,58 @@ export const REPOS = [
     "backImage": "/projects/original/henad-wordmark-card.webp",
     "imageTransparent": true,
     "stars": 1,
-    "updated": "2026-12-08"
+    "updated": "2026-12-10"
+  },
+  {
+    "title": "YouNeeK Death Terminal™",
+    "repoName": "Death-terminal-",
+    "description": "A brutalist, GPU-accelerated terminal with AI command suggestions, Vulkan rendering, SSH, and Lua config. The card links the landing page, with downloads and install commands for Windows, macOS, and Linux.",
+    "language": "Zig",
+    "link": "https://github.com/AndrewGrayYouNeeK/Death-terminal-",
+    "sites": [
+      {
+        "url": "https://terminal.youneek.dev",
+        "label": "terminal.youneek.dev"
+      }
+    ],
+    "image": "/projects/original/death-terminal.jpg",
+    "backImage": "/projects/original/death-terminal.jpg",
+    "stars": 1,
+    "updated": "2026-12-10"
+  },
+  {
+    "title": "YouNeeK Pro Radar™",
+    "repoName": "youneekproradarBABY",
+    "description": "Military-style NEXRAD radar and severe-weather tracker: live radar mosaics, NWS alert overlays, NOAA weather radio, and a one-tap shelter SMS to your contacts.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneekproradarBABY",
+    "sites": [
+      {
+        "url": "https://youneekproradar.com",
+        "label": "youneekproradar.com"
+      }
+    ],
+    "image": "/projects/original/pro-radar-neon.webp",
+    "backImage": "/projects/original/pro-radar-neon.webp",
+    "stars": 0,
+    "updated": "2026-12-10"
+  },
+  {
+    "title": "YouNeeK Pro Radar™ (YNK222)",
+    "repoName": "youneek-pro-radarYNK222",
+    "description": "The Pro Radar weather app on its own: radar, a 3D globe, forecasts, lightning, hurricanes, wildfires, NOAA radio, and emergency SMS drafts.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneek-pro-radarYNK222",
+    "sites": [
+      {
+        "url": "https://youneek-pro-radarynk222.youneekartifacts.workers.dev",
+        "label": "youneek-pro-radarynk222.youneekartifacts.workers.dev"
+      }
+    ],
+    "image": "/projects/pro-radar-ynk222-front.jpg",
+    "backImage": "/projects/pro-radar-ynk222-back.jpg",
+    "stars": 1,
+    "updated": "2026-12-10"
   },
   {
     "title": "Used Artifacts™",
@@ -74,23 +91,6 @@ export const REPOS = [
     "imageTransparent": true,
     "stars": 0,
     "updated": "2026-12-02"
-  },
-  {
-    "title": "YouNeeK Pro Radar™",
-    "repoName": "youneekproradarBABY",
-    "description": "Military-style NEXRAD radar and severe-weather tracker: live radar mosaics, NWS alert overlays, NOAA weather radio, and a one-tap shelter SMS to your contacts.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneekproradarBABY",
-    "sites": [
-      {
-        "url": "https://youneekproradar.com",
-        "label": "youneekproradar.com"
-      }
-    ],
-    "image": "/projects/original/pro-radar-neon.webp",
-    "backImage": "/projects/original/pro-radar-neon.webp",
-    "stars": 0,
-    "updated": "2026-12-01"
   },
   {
     "title": "10,000 The Final Boss™",
@@ -235,18 +235,6 @@ export const REPOS = [
     "updated": "2026-10-29"
   },
   {
-    "title": "youneek.xyz™",
-    "repoName": "youneek.xyz",
-    "description": "This portfolio. A cyberpunk page with one card per public GitHub repo. A card shows a site link only after the URL answers; otherwise it shows TV static.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneek.xyz",
-    "sites": [],
-    "image": "",
-    "backImage": "",
-    "stars": 1,
-    "updated": "2026-12-08"
-  },
-  {
     "title": "YouNeeK Satellite Tracker™",
     "repoName": "youneek-satellite-tracker",
     "description": "Live 3D globe of satellite positions from CelesTrak orbital data: Starlink, the ISS, GPS, and more, with time simulation, search, and an AR mode.",
@@ -256,7 +244,19 @@ export const REPOS = [
     "image": "",
     "backImage": "",
     "stars": 0,
-    "updated": "2026-11-30"
+    "updated": "2026-12-10"
+  },
+  {
+    "title": "youneek.xyz™",
+    "repoName": "youneek.xyz",
+    "description": "This portfolio. A cyberpunk page with one card per public GitHub repo. A card shows a site link only after the URL answers; otherwise it shows TV static.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneek.xyz",
+    "sites": [],
+    "image": "",
+    "backImage": "",
+    "stars": 1,
+    "updated": "2026-12-09"
   },
   {
     "title": "youneek.dev™",

@@ -21,7 +21,7 @@ export const REPOS = [
     "backImage": "/projects/original/henad-wordmark-card.webp",
     "imageTransparent": true,
     "stars": 1,
-    "updated": "2026-12-10"
+    "updated": "2026-12-12"
   },
   {
     "title": "YouNeeK Death Terminal™",
@@ -235,18 +235,6 @@ export const REPOS = [
     "updated": "2026-10-29"
   },
   {
-    "title": "YouNeeK Satellite Tracker™",
-    "repoName": "youneek-satellite-tracker",
-    "description": "Live 3D globe of satellite positions from CelesTrak orbital data: Starlink, the ISS, GPS, and more, with time simulation, search, and an AR mode.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneek-satellite-tracker",
-    "sites": [],
-    "image": "",
-    "backImage": "",
-    "stars": 0,
-    "updated": "2026-12-10"
-  },
-  {
     "title": "youneek.xyz™",
     "repoName": "youneek.xyz",
     "description": "This portfolio. A cyberpunk page with one card per public GitHub repo. A card shows a site link only after the URL answers; otherwise it shows TV static.",
@@ -256,6 +244,18 @@ export const REPOS = [
     "image": "",
     "backImage": "",
     "stars": 1,
+    "updated": "2026-12-11"
+  },
+  {
+    "title": "YouNeeK Satellite Tracker™",
+    "repoName": "youneek-satellite-tracker",
+    "description": "Live 3D globe of satellite positions from CelesTrak orbital data: Starlink, the ISS, GPS, and more, with time simulation, search, and an AR mode.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneek-satellite-tracker",
+    "sites": [],
+    "image": "",
+    "backImage": "",
+    "stars": 0,
     "updated": "2026-12-10"
   },
   {

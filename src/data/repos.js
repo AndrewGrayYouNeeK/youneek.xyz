@@ -17,8 +17,8 @@ export const REPOS = [
         "label": "henad.youneek.xyz"
       }
     ],
-    "image": "/projects/original/henad-wordmark.webp",
-    "backImage": "/projects/original/henad-wordmark-card.webp",
+    "image": "/projects/original/henad-fire-hn.webp",
+    "backImage": "/projects/original/henad-fire-hn-card.webp",
     "imageTransparent": true,
     "stars": 1,
     "updated": "2026-12-12"

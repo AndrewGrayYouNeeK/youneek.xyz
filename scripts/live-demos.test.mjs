@@ -278,9 +278,9 @@ assert.equal(byName['10000TheFinalBoss'].image, '/projects/original/roll10000-lo
 assert.equal(byName['10000TheFinalBoss'].backImage, '/projects/original/roll10000-logo-card.jpg');
 assert.equal(byName['used-artifacts'].image, '/projects/original/used-artifacts-logo.png', 'Used Artifacts uses the official transparent logo');
 assert.equal(byName['used-artifacts'].imageTransparent, true);
-assert.equal(byName['Henad'].image, '/projects/original/henad-wordmark.webp');
-assert.equal(byName['Henad'].imageTransparent, true, 'Henad card uses the temporary HENAD text wordmark');
-assert.equal(byName['Henad'].backImage, '/projects/original/henad-wordmark-card.webp');
+assert.equal(byName['Henad'].image, '/projects/original/henad-fire-hn.webp');
+assert.equal(byName['Henad'].imageTransparent, true, 'Henad card renders the Fire HN logo with no fill behind it');
+assert.equal(byName['Henad'].backImage, '/projects/original/henad-fire-hn-card.webp');
 assert.equal(byName['used-artifacts'].backImage, '/projects/original/used-artifacts-logo-card.jpg');
 assert.deepEqual(siteUrls('used-artifacts'), ['https://usedartifacts.com']);
 assert.match(byName['used-artifacts'].description, /coming soon/i);

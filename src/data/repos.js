@@ -2,6 +2,24 @@
 // Edit sites.config.json to add a repository site, then run npm run sync:repos.
 export const REPOS = [
   {
+    "title": "Air Traffic Controller™",
+    "repoName": "YNKAIRTRAFFICGAME",
+    "description": "YNK Air Traffic is the iPhone game for this repo: a guided tutorial, thumb controls, voice clearances, and offline play. The browser build keeps radar, incidents, and scores on the device.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/YNKAIRTRAFFICGAME",
+    "sites": [
+      {
+        "url": "https://youneek.xyz/air-traffic",
+        "label": "YNK Air Traffic™"
+      }
+    ],
+    "image": "/projects/ynk-air-traffic-icon.png",
+    "backImage": "/projects/ynk-air-traffic-back.jpg",
+    "imageTransparent": true,
+    "stars": 0,
+    "updated": "2026-12-14"
+  },
+  {
     "title": "Henad™",
     "repoName": "Henad",
     "description": "The architecture of understanding. Forecasts your numbers, weather, and markets, and talks back.",
@@ -21,7 +39,7 @@ export const REPOS = [
     "backImage": "/projects/original/henad-fire-hn-card.webp",
     "imageTransparent": true,
     "stars": 1,
-    "updated": "2026-12-13"
+    "updated": "2026-12-14"
   },
   {
     "title": "YouNeeK CloudRipper™",
@@ -38,7 +56,7 @@ export const REPOS = [
     "image": "/projects/cloudripper-front.jpg",
     "backImage": "/projects/cloudripper-back.jpg",
     "stars": 1,
-    "updated": "2026-12-13"
+    "updated": "2026-12-14"
   },
   {
     "title": "YouNeeK Death Terminal™",
@@ -163,24 +181,6 @@ export const REPOS = [
     "updated": "2026-11-30"
   },
   {
-    "title": "Air Traffic Controller™",
-    "repoName": "YNKAIRTRAFFICGAME",
-    "description": "YNK Air Traffic is the iPhone game for this repo: a guided tutorial, thumb controls, voice clearances, and offline play. The browser build keeps radar, incidents, and scores on the device.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/YNKAIRTRAFFICGAME",
-    "sites": [
-      {
-        "url": "https://youneek.xyz/air-traffic",
-        "label": "YNK Air Traffic™"
-      }
-    ],
-    "image": "/projects/ynk-air-traffic-icon.png",
-    "backImage": "/projects/ynk-air-traffic-back.jpg",
-    "imageTransparent": true,
-    "stars": 0,
-    "updated": "2026-11-27"
-  },
-  {
     "title": "The Architects™",
     "repoName": "the-architects",
     "description": "A satirical strategy game built in Godot. You run a fictional shadow faction through human vessels from 2031 to the horizon, keeping Belief high and Heat low.",
@@ -233,6 +233,18 @@ export const REPOS = [
     "imageContain": true,
     "stars": 0,
     "updated": "2026-10-29"
+  },
+  {
+    "title": "Calculator™",
+    "repoName": "Calculator-",
+    "description": "Savage Calculator: a React calculator with scientific functions, mathjs expression parsing, live preview, and a history you can reuse with Ans.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/Calculator-",
+    "sites": [],
+    "image": "",
+    "backImage": "",
+    "stars": 0,
+    "updated": "2026-12-14"
   },
   {
     "title": "youneek.xyz™",
@@ -401,18 +413,6 @@ export const REPOS = [
     "backImage": "",
     "stars": 0,
     "updated": "2026-08-20"
-  },
-  {
-    "title": "Calculator™",
-    "repoName": "Calculator-",
-    "description": "Savage Calculator: a React calculator with scientific functions, mathjs expression parsing, live preview, and a history you can reuse with Ans.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/Calculator-",
-    "sites": [],
-    "image": "",
-    "backImage": "",
-    "stars": 0,
-    "updated": "2026-05-12"
   },
   {
     "title": "CryptoVault™",

@@ -2,24 +2,6 @@
 // Edit sites.config.json to add a repository site, then run npm run sync:repos.
 export const REPOS = [
   {
-    "title": "Air Traffic Controller™",
-    "repoName": "YNKAIRTRAFFICGAME",
-    "description": "YNK Air Traffic is the iPhone game for this repo: a guided tutorial, thumb controls, voice clearances, and offline play. The browser build keeps radar, incidents, and scores on the device.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/YNKAIRTRAFFICGAME",
-    "sites": [
-      {
-        "url": "https://youneek.xyz/air-traffic",
-        "label": "YNK Air Traffic™"
-      }
-    ],
-    "image": "/projects/ynk-air-traffic-icon.png",
-    "backImage": "/projects/ynk-air-traffic-back.jpg",
-    "imageTransparent": true,
-    "stars": 0,
-    "updated": "2026-12-14"
-  },
-  {
     "title": "Henad™",
     "repoName": "Henad",
     "description": "The architecture of understanding. Forecasts your numbers, weather, and markets, and talks back.",
@@ -39,6 +21,24 @@ export const REPOS = [
     "backImage": "/projects/original/henad-fire-hn-card.webp",
     "imageTransparent": true,
     "stars": 1,
+    "updated": "2026-12-15"
+  },
+  {
+    "title": "Air Traffic Controller™",
+    "repoName": "YNKAIRTRAFFICGAME",
+    "description": "YNK Air Traffic is the iPhone game for this repo: a guided tutorial, thumb controls, voice clearances, and offline play. The browser build keeps radar, incidents, and scores on the device.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/YNKAIRTRAFFICGAME",
+    "sites": [
+      {
+        "url": "https://youneek.xyz/air-traffic",
+        "label": "YNK Air Traffic™"
+      }
+    ],
+    "image": "/projects/ynk-air-traffic-icon.png",
+    "backImage": "/projects/ynk-air-traffic-back.jpg",
+    "imageTransparent": true,
+    "stars": 0,
     "updated": "2026-12-14"
   },
   {
@@ -235,6 +235,18 @@ export const REPOS = [
     "updated": "2026-10-29"
   },
   {
+    "title": "youneek.xyz™",
+    "repoName": "youneek.xyz",
+    "description": "This portfolio. A cyberpunk page with one card per public GitHub repo. A card shows a site link only after the URL answers; otherwise it shows TV static.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneek.xyz",
+    "sites": [],
+    "image": "",
+    "backImage": "",
+    "stars": 1,
+    "updated": "2026-12-15"
+  },
+  {
     "title": "Calculator™",
     "repoName": "Calculator-",
     "description": "Savage Calculator: a React calculator with scientific functions, mathjs expression parsing, live preview, and a history you can reuse with Ans.",
@@ -245,18 +257,6 @@ export const REPOS = [
     "backImage": "",
     "stars": 0,
     "updated": "2026-12-14"
-  },
-  {
-    "title": "youneek.xyz™",
-    "repoName": "youneek.xyz",
-    "description": "This portfolio. A cyberpunk page with one card per public GitHub repo. A card shows a site link only after the URL answers; otherwise it shows TV static.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneek.xyz",
-    "sites": [],
-    "image": "",
-    "backImage": "",
-    "stars": 1,
-    "updated": "2026-12-13"
   },
   {
     "title": "YouNeeK Satellite Tracker™",

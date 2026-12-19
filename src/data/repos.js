@@ -2,6 +2,59 @@
 // Edit sites.config.json to add a repository site, then run npm run sync:repos.
 export const REPOS = [
   {
+    "title": "3i-Atlas™",
+    "repoName": "3i-atlas-the-gameYNK",
+    "description": "A stealth strategy game. You are interstellar comet 3I/ATLAS and must keep your comet disguise intact across eight stages while observatories watch. Easy, Medium, and Hard modes.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/3i-atlas-the-gameYNK",
+    "sites": [
+      {
+        "url": "https://3iatlasgame.xyz",
+        "label": "3iatlasgame.xyz"
+      }
+    ],
+    "image": "/projects/original/3i-atlas-logo-transparent.png",
+    "backImage": "/projects/original/3i-atlas-logo-card.jpg",
+    "imageTransparent": true,
+    "stars": 0,
+    "updated": "2026-12-19"
+  },
+  {
+    "title": "YouNeeK Pro Radar™ (YNK222)",
+    "repoName": "youneek-pro-radarYNK222",
+    "description": "The Pro Radar weather app on its own: radar, a 3D globe, forecasts, lightning, hurricanes, wildfires, NOAA radio, and emergency SMS drafts.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneek-pro-radarYNK222",
+    "sites": [
+      {
+        "url": "https://youneek-pro-radarynk222.youneekartifacts.workers.dev",
+        "label": "youneek-pro-radarynk222.youneekartifacts.workers.dev"
+      }
+    ],
+    "image": "/projects/pro-radar-ynk222-front.jpg",
+    "backImage": "/projects/pro-radar-ynk222-back.jpg",
+    "stars": 1,
+    "updated": "2026-12-19"
+  },
+  {
+    "title": "YouNeeK Time™",
+    "repoName": "YouNeeKTimeTheFinalBoss",
+    "description": "A dark, minimal clock for the web with a custom clock face, hourly sound, and a live moon phase. Has an Apple Watch app. Runs fully in the browser.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/YouNeeKTimeTheFinalBoss",
+    "sites": [
+      {
+        "url": "https://youneektime.com",
+        "label": "youneektime.com"
+      }
+    ],
+    "image": "/projects/original/youneek-time-watch.jpg",
+    "backImage": "/projects/original/youneek-time-watch.jpg",
+    "imageContain": true,
+    "stars": 1,
+    "updated": "2026-12-19"
+  },
+  {
     "title": "YouNeeK Death Terminal™",
     "repoName": "Death-terminal-",
     "description": "A brutalist, GPU-accelerated terminal with AI command suggestions, Vulkan rendering, SSH, and Lua config. The card links the landing page, with downloads and install commands for Windows, macOS, and Linux.",
@@ -93,23 +146,6 @@ export const REPOS = [
     "updated": "2026-12-13"
   },
   {
-    "title": "YouNeeK Pro Radar™ (YNK222)",
-    "repoName": "youneek-pro-radarYNK222",
-    "description": "The Pro Radar weather app on its own: radar, a 3D globe, forecasts, lightning, hurricanes, wildfires, NOAA radio, and emergency SMS drafts.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneek-pro-radarYNK222",
-    "sites": [
-      {
-        "url": "https://youneek-pro-radarynk222.youneekartifacts.workers.dev",
-        "label": "youneek-pro-radarynk222.youneekartifacts.workers.dev"
-      }
-    ],
-    "image": "/projects/pro-radar-ynk222-front.jpg",
-    "backImage": "/projects/pro-radar-ynk222-back.jpg",
-    "stars": 1,
-    "updated": "2026-12-13"
-  },
-  {
     "title": "Used Artifacts™",
     "repoName": "used-artifacts",
     "description": "A marketplace for buying and selling used artifacts, with ID-verified sellers, signed provenance statements, payment held until delivery, and the Beta Founder badge program. The live site is coming soon.",
@@ -141,42 +177,6 @@ export const REPOS = [
     ],
     "image": "/projects/original/roll10000-logo-card.jpg",
     "backImage": "/projects/original/roll10000-logo-card.jpg",
-    "stars": 1,
-    "updated": "2026-11-30"
-  },
-  {
-    "title": "3i-Atlas™",
-    "repoName": "3i-atlas-the-gameYNK",
-    "description": "A stealth strategy game. You are interstellar comet 3I/ATLAS and must keep your comet disguise intact across eight stages while observatories watch. Easy, Medium, and Hard modes.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/3i-atlas-the-gameYNK",
-    "sites": [
-      {
-        "url": "https://3iatlasgame.xyz",
-        "label": "3iatlasgame.xyz"
-      }
-    ],
-    "image": "/projects/original/3i-atlas-logo-transparent.png",
-    "backImage": "/projects/original/3i-atlas-logo-card.jpg",
-    "imageTransparent": true,
-    "stars": 0,
-    "updated": "2026-11-30"
-  },
-  {
-    "title": "YouNeeK Time™",
-    "repoName": "YouNeeKTimeTheFinalBoss",
-    "description": "A dark, minimal clock for the web with a custom clock face, hourly sound, and a live moon phase. Has an Apple Watch app. Runs fully in the browser.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/YouNeeKTimeTheFinalBoss",
-    "sites": [
-      {
-        "url": "https://youneektime.com",
-        "label": "youneektime.com"
-      }
-    ],
-    "image": "/projects/original/youneek-time-watch.jpg",
-    "backImage": "/projects/original/youneek-time-watch.jpg",
-    "imageContain": true,
     "stars": 1,
     "updated": "2026-11-30"
   },
@@ -244,7 +244,7 @@ export const REPOS = [
     "image": "",
     "backImage": "",
     "stars": 1,
-    "updated": "2026-12-17"
+    "updated": "2026-12-18"
   },
   {
     "title": "Calculator™",

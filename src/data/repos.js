@@ -2,6 +2,28 @@
 // Edit sites.config.json to add a repository site, then run npm run sync:repos.
 export const REPOS = [
   {
+    "title": "Henad™",
+    "repoName": "Henad",
+    "description": "The architecture of understanding. Forecasts your numbers, weather, and markets, and talks back.",
+    "language": "Python",
+    "link": "https://github.com/AndrewGrayYouNeeK/Henad",
+    "sites": [
+      {
+        "url": "https://henad.youneek.dev",
+        "label": "henad.youneek.dev"
+      },
+      {
+        "url": "https://henad.youneek.xyz",
+        "label": "henad.youneek.xyz"
+      }
+    ],
+    "image": "/projects/original/henad-fire-hn.webp",
+    "backImage": "/projects/original/henad-fire-hn-card.webp",
+    "imageTransparent": true,
+    "stars": 1,
+    "updated": "2026-12-21"
+  },
+  {
     "title": "3i-Atlas™",
     "repoName": "3i-atlas-the-gameYNK",
     "description": "A stealth strategy game. You are interstellar comet 3I/ATLAS and must keep your comet disguise intact across eight stages while observatories watch. Easy, Medium, and Hard modes.",
@@ -70,28 +92,6 @@ export const REPOS = [
     "backImage": "/projects/original/death-terminal.jpg",
     "stars": 1,
     "updated": "2026-12-17"
-  },
-  {
-    "title": "Henad™",
-    "repoName": "Henad",
-    "description": "The architecture of understanding. Forecasts your numbers, weather, and markets, and talks back.",
-    "language": "Python",
-    "link": "https://github.com/AndrewGrayYouNeeK/Henad",
-    "sites": [
-      {
-        "url": "https://henad.youneek.dev",
-        "label": "henad.youneek.dev"
-      },
-      {
-        "url": "https://henad.youneek.xyz",
-        "label": "henad.youneek.xyz"
-      }
-    ],
-    "image": "/projects/original/henad-fire-hn.webp",
-    "backImage": "/projects/original/henad-fire-hn-card.webp",
-    "imageTransparent": true,
-    "stars": 1,
-    "updated": "2026-12-15"
   },
   {
     "title": "Air Traffic Controller™",
@@ -244,7 +244,7 @@ export const REPOS = [
     "image": "",
     "backImage": "",
     "stars": 1,
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
   },
   {
     "title": "Calculator™",

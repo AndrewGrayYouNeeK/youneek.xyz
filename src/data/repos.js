@@ -21,7 +21,7 @@ export const REPOS = [
     "backImage": "/projects/original/henad-fire-hn-card.webp",
     "imageTransparent": true,
     "stars": 1,
-    "updated": "2026-12-23"
+    "updated": "2026-12-25"
   },
   {
     "title": "3i-Atlas™",
@@ -244,7 +244,7 @@ export const REPOS = [
     "image": "",
     "backImage": "",
     "stars": 1,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   {
     "title": "Calculator™",

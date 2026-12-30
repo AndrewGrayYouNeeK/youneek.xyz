@@ -68,6 +68,10 @@ export const REPOS = [
       {
         "url": "https://youneektime.com",
         "label": "youneektime.com"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/youneek-time/id6758902769",
+        "label": "App Store"
       }
     ],
     "image": "/projects/original/youneek-time-watch.jpg",
@@ -235,6 +239,37 @@ export const REPOS = [
     "updated": "2026-10-29"
   },
   {
+    "title": "YouNeeK™ 369™",
+    "repoName": "youneek-369",
+    "description": "YouNeeK™ 369™ is a pulse, not a 60-minute clock. Three 80-minute phases, a 3.6.9 flash at midnight, then a reset to zero. No AM. No PM. Just rhythm.",
+    "language": "iOS",
+    "link": "",
+    "sites": [
+      {
+        "url": "https://apps.apple.com/us/app/youneek-369/id6758226028",
+        "label": "App Store"
+      }
+    ],
+    "image": "/projects/youneek-369-front.jpg",
+    "backImage": "/projects/youneek-369-back.jpg",
+    "imageContain": true,
+    "stars": 0,
+    "updated": "2026-02-03",
+    "extra": true
+  },
+  {
+    "title": "youneek.dev™",
+    "repoName": "youneek-dev",
+    "description": "YouNeeK tools: CloudRipper, Death Terminal, and Henad.",
+    "language": "HTML",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneek-dev",
+    "sites": [],
+    "image": "",
+    "backImage": "",
+    "stars": 0,
+    "updated": "2026-12-30"
+  },
+  {
     "title": "youneek.xyz™",
     "repoName": "youneek.xyz",
     "description": "This portfolio. A cyberpunk page with one card per public GitHub repo. A card shows a site link only after the URL answers; otherwise it shows TV static.",
@@ -244,7 +279,7 @@ export const REPOS = [
     "image": "",
     "backImage": "",
     "stars": 1,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   {
     "title": "Calculator™",
@@ -269,18 +304,6 @@ export const REPOS = [
     "backImage": "",
     "stars": 0,
     "updated": "2026-12-10"
-  },
-  {
-    "title": "youneek.dev™",
-    "repoName": "youneek-dev",
-    "description": "YouNeeK tools: CloudRipper, Death Terminal, and Henad.",
-    "language": "HTML",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneek-dev",
-    "sites": [],
-    "image": "",
-    "backImage": "",
-    "stars": 0,
-    "updated": "2026-11-30"
   },
   {
     "title": "Unique Sky™",

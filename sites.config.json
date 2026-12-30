@@ -61,7 +61,11 @@
       "title": "YouNeeK Time™",
       "description": "A dark, minimal clock for the web with a custom clock face, hourly sound, and a live moon phase. Has an Apple Watch app. Runs fully in the browser.",
       "sites": [
-        "https://youneektime.com"
+        "https://youneektime.com",
+        {
+          "url": "https://apps.apple.com/us/app/youneek-time/id6758902769",
+          "label": "App Store"
+        }
       ],
       "image": "/projects/original/youneek-time-watch.jpg",
       "backImage": "/projects/original/youneek-time-watch.jpg",
@@ -236,6 +240,22 @@
       ],
       "image": "/projects/the-architects-front.jpg",
       "backImage": "/projects/the-architects-back.jpg"
+    },
+    {
+      "repoName": "youneek-369",
+      "title": "YouNeeK™ 369™",
+      "language": "iOS",
+      "updated": "2026-02-03",
+      "description": "YouNeeK™ 369™ is a pulse, not a 60-minute clock. Three 80-minute phases, a 3.6.9 flash at midnight, then a reset to zero. No AM. No PM. Just rhythm.",
+      "sites": [
+        {
+          "url": "https://apps.apple.com/us/app/youneek-369/id6758226028",
+          "label": "App Store"
+        }
+      ],
+      "image": "/projects/youneek-369-front.jpg",
+      "backImage": "/projects/youneek-369-back.jpg",
+      "imageContain": true
     }
   ]
 }

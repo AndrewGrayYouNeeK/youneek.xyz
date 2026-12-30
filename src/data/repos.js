@@ -68,6 +68,10 @@ export const REPOS = [
       {
         "url": "https://youneektime.com",
         "label": "youneektime.com"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/youneek-time/id6758902769",
+        "label": "App Store"
       }
     ],
     "image": "/projects/original/youneek-time-watch.jpg",
@@ -233,6 +237,25 @@ export const REPOS = [
     "imageContain": true,
     "stars": 0,
     "updated": "2026-10-29"
+  },
+  {
+    "title": "YouNeek 369",
+    "repoName": "youneek-369",
+    "description": "iPhone rhythm app with three 80-minute phases. Midnight flashes 3.6.9 and the display resets. No AM or PM.",
+    "language": "iOS",
+    "link": "",
+    "sites": [
+      {
+        "url": "https://apps.apple.com/us/app/youneek-369/id6758226028",
+        "label": "App Store"
+      }
+    ],
+    "image": "/projects/youneek-369-icon.jpg",
+    "backImage": "/projects/youneek-369-icon.jpg",
+    "imageContain": true,
+    "stars": 0,
+    "updated": "2026-02-03",
+    "extra": true
   },
   {
     "title": "youneek.xyz™",

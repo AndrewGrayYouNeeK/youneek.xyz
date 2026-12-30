@@ -163,7 +163,11 @@ assert.deepEqual(siteUrls('the-architects'), [
 assert.equal(byName['youneek-calendar'].extra, true);
 assert.equal(byName['the-architects'].extra, true);
 assert.deepEqual(siteUrls('3i-atlas-the-gameYNK'), ['https://3iatlasgame.xyz']);
-assert.deepEqual(siteUrls('YouNeeKTimeTheFinalBoss'), ['https://youneektime.com']);
+assert.deepEqual(siteUrls('YouNeeKTimeTheFinalBoss'), [
+  'https://youneektime.com',
+  'https://apps.apple.com/us/app/youneek-time/id6758902769',
+]);
+assert.equal(byName['YouNeeKTimeTheFinalBoss'].sites[1].label, 'App Store');
 assert.deepEqual(siteUrls('youneekproradarBABY'), ['https://youneekproradar.com']);
 assert.deepEqual(siteUrls('Henad'), [
   'https://henad.youneek.dev',
@@ -179,6 +183,14 @@ assert.deepEqual(siteUrls('youneek-time'), [
   'https://apps.apple.com/us/app/youneek-time/id6758902769',
 ]);
 assert.equal(byName['youneek-time'].sites[0].label, 'App Store');
+assert.equal(byName['youneek-369'].title, 'YouNeek 369');
+assert.equal(byName['youneek-369'].extra, true);
+assert.deepEqual(siteUrls('youneek-369'), [
+  'https://apps.apple.com/us/app/youneek-369/id6758226028',
+]);
+assert.equal(byName['youneek-369'].sites[0].label, 'App Store');
+assert.equal(byName['youneek-369'].image, '/projects/youneek-369-icon.jpg');
+assert.equal(byName['youneek-369'].backImage, '/projects/youneek-369-icon.jpg');
 assert.deepEqual(siteUrls('youneek-pro-radar'), []);
 assert.deepEqual(siteUrls('Death-terminal-'), ['https://terminal.youneek.dev']);
 assert.equal(byName['Death-terminal-'].sites[0].label, 'terminal.youneek.dev');

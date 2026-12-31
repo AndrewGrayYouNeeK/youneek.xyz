@@ -2,6 +2,24 @@
 // Edit sites.config.json to add a repository site, then run npm run sync:repos.
 export const REPOS = [
   {
+    "title": "3i-Atlas™",
+    "repoName": "3i-atlas-the-gameYNK",
+    "description": "A stealth strategy game. You are interstellar comet 3I/ATLAS and must keep your comet disguise intact across eight stages while observatories watch. Easy, Medium, and Hard modes.",
+    "language": "JavaScript",
+    "link": "https://github.com/AndrewGrayYouNeeK/3i-atlas-the-gameYNK",
+    "sites": [
+      {
+        "url": "https://3iatlasgame.xyz",
+        "label": "3iatlasgame.xyz"
+      }
+    ],
+    "image": "/projects/original/3i-atlas-logo-transparent.png",
+    "backImage": "/projects/original/3i-atlas-logo-card.jpg",
+    "imageTransparent": true,
+    "stars": 0,
+    "updated": "2026-12-30"
+  },
+  {
     "title": "Henad™",
     "repoName": "Henad",
     "description": "The architecture of understanding. Forecasts your numbers, weather, and markets, and talks back.",
@@ -22,24 +40,6 @@ export const REPOS = [
     "imageTransparent": true,
     "stars": 1,
     "updated": "2026-12-30"
-  },
-  {
-    "title": "3i-Atlas™",
-    "repoName": "3i-atlas-the-gameYNK",
-    "description": "A stealth strategy game. You are interstellar comet 3I/ATLAS and must keep your comet disguise intact across eight stages while observatories watch. Easy, Medium, and Hard modes.",
-    "language": "JavaScript",
-    "link": "https://github.com/AndrewGrayYouNeeK/3i-atlas-the-gameYNK",
-    "sites": [
-      {
-        "url": "https://3iatlasgame.xyz",
-        "label": "3iatlasgame.xyz"
-      }
-    ],
-    "image": "/projects/original/3i-atlas-logo-transparent.png",
-    "backImage": "/projects/original/3i-atlas-logo-card.jpg",
-    "imageTransparent": true,
-    "stars": 0,
-    "updated": "2026-12-19"
   },
   {
     "title": "YouNeeK Pro Radar™ (YNK222)",

@@ -258,18 +258,6 @@ export const REPOS = [
     "extra": true
   },
   {
-    "title": "youneek.dev™",
-    "repoName": "youneek-dev",
-    "description": "YouNeeK tools: CloudRipper, Death Terminal, and Henad.",
-    "language": "HTML",
-    "link": "https://github.com/AndrewGrayYouNeeK/youneek-dev",
-    "sites": [],
-    "image": "",
-    "backImage": "",
-    "stars": 0,
-    "updated": "2026-12-30"
-  },
-  {
     "title": "youneek.xyz™",
     "repoName": "youneek.xyz",
     "description": "This portfolio. A cyberpunk page with one card per public GitHub repo. A card shows a site link only after the URL answers; otherwise it shows TV static.",
@@ -279,6 +267,18 @@ export const REPOS = [
     "image": "",
     "backImage": "",
     "stars": 1,
+    "updated": "2026-12-31"
+  },
+  {
+    "title": "youneek.dev™",
+    "repoName": "youneek-dev",
+    "description": "YouNeeK tools: CloudRipper, Death Terminal, and Henad.",
+    "language": "HTML",
+    "link": "https://github.com/AndrewGrayYouNeeK/youneek-dev",
+    "sites": [],
+    "image": "",
+    "backImage": "",
+    "stars": 0,
     "updated": "2026-12-30"
   },
   {
